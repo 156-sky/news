@@ -1,0 +1,1 @@
+import{c as e,w as t,i as o,o as a,b as s}from"./index-BMwDvo0T.js";import{_ as d}from"./_plugin-vue_export-helper.BCo6x5W8.js";const n=d({data:()=>({title:"Hello"}),onLoad(){},methods:{}},[["render",function(d,n,r,i,l,c){const p=o;return a(),e(p,{class:"content"},{default:t((()=>[s(" index>>> ")])),_:1})}],["__scopeId","data-v-73ddbf48"]]);export{n as default};

@@ -1,0 +1,1 @@
+import{c as a,w as s,i as t,o as e,a as r,b as o}from"./index-BMwDvo0T.js";import{_ as n}from"./_plugin-vue_export-helper.BCo6x5W8.js";const l=n({data:()=>({}),methods:{}},[["render",function(n,l,u,d,i,p){const f=t;return e(),a(f,null,{default:s((()=>[r(f,{class:"text-primary01"},{default:s((()=>[o(" 测试是否有效 ")])),_:1})])),_:1})}]]);export{l as default};
